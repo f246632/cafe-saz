@@ -1,0 +1,43 @@
+{
+  "google_rating": "4.8/5",
+  "total_reviews": 338,
+  "reviews": [
+    {
+      "author": "Kitchen I.",
+      "rating": 5,
+      "text": "Finally some great, clean and tasty gulf-style eats! Berlin is full of places that promise what Saz promises. But unlike so many, they deliver",
+      "date": "1 year ago",
+      "highlights": ["authentic", "quality", "delivery"]
+    },
+    {
+      "author": "Peter B.",
+      "rating": 5,
+      "text": "Really great coffee and savory + sweet Turkish dishes...Everything was delicious, and the service excellent.",
+      "date": "5 months ago",
+      "highlights": ["coffee", "Turkish dishes", "service"]
+    },
+    {
+      "author": "Dana S.",
+      "rating": 5,
+      "text": "Wir waren zum Frühstück hier...Auch das bestellte Frühstück war richtig gut. Hier würden wir jederzeit wieder frühstücken",
+      "date": "6 months ago",
+      "highlights": ["breakfast", "quality"],
+      "language": "de"
+    },
+    {
+      "author": "ceruleanblue b.",
+      "rating": 5,
+      "text": "Sehr leckerer quiche und heiße schoki mit espressoshot. Super freundlich und gemütlich.",
+      "date": "8 months ago",
+      "highlights": ["quiche", "hot chocolate", "cozy"],
+      "language": "de"
+    },
+    {
+      "author": "Ameya A.",
+      "rating": 5,
+      "text": "Lovely cafe shop. The chocolate truffle cake and carrot cake we ordered were OMG. We were blown away",
+      "date": "3 years ago",
+      "highlights": ["cakes", "desserts"]
+    }
+  ]
+}

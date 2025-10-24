@@ -1,0 +1,127 @@
+{
+  "categories": [
+    {
+      "name": "Turkish Breakfast Specialties",
+      "name_de": "Türkische Frühstücksspezialitäten",
+      "items": [
+        {
+          "name": "Menemen",
+          "description": "Turkish scrambled eggs with tomatoes and peppers",
+          "description_de": "Türkisches Rührei mit Tomaten und Paprika",
+          "featured": true
+        },
+        {
+          "name": "Gözleme",
+          "description": "Turkish filled flatbread with spinach",
+          "description_de": "Türkisches Fladenbrot mit Spinat gefüllt",
+          "featured": true
+        },
+        {
+          "name": "Shakshuka",
+          "description": "Eggs in tomato sauce",
+          "description_de": "Eier in Tomatensauce"
+        },
+        {
+          "name": "Turkish Omelette",
+          "description": "Traditional style omelette",
+          "description_de": "Traditionelles Omelett"
+        }
+      ]
+    },
+    {
+      "name": "Pastries & Desserts",
+      "name_de": "Gebäck & Desserts",
+      "items": [
+        {
+          "name": "Baklava",
+          "description": "Traditional and vegan options available",
+          "description_de": "Traditionell und vegan erhältlich",
+          "featured": true,
+          "vegan_option": true
+        },
+        {
+          "name": "Quiche",
+          "description": "Homemade quiche",
+          "description_de": "Hausgemachte Quiche",
+          "featured": true
+        },
+        {
+          "name": "Chocolate Truffle Cake",
+          "description": "Rich and decadent",
+          "description_de": "Reich und dekadent"
+        },
+        {
+          "name": "Carrot Cake",
+          "description": "Homemade classic",
+          "description_de": "Hausgemachter Klassiker"
+        },
+        {
+          "name": "Croissants",
+          "description": "Fresh daily",
+          "description_de": "Täglich frisch"
+        },
+        {
+          "name": "Berliner",
+          "description": "German donuts",
+          "description_de": "Deutsche Krapfen"
+        }
+      ]
+    },
+    {
+      "name": "Coffee & Beverages",
+      "name_de": "Kaffee & Getränke",
+      "items": [
+        {
+          "name": "Turkish Coffee",
+          "description": "Homemade traditional style",
+          "description_de": "Hausgemacht traditionelle Art",
+          "featured": true
+        },
+        {
+          "name": "Cappuccino",
+          "description": "Italian style",
+          "description_de": "Italienische Art"
+        },
+        {
+          "name": "Hot Chocolate with Espresso Shot",
+          "description": "Customer favorite",
+          "description_de": "Kundenliebling",
+          "featured": true
+        },
+        {
+          "name": "Tea Selection",
+          "description": "Wide variety of teas",
+          "description_de": "Große Auswahl an Teesorten"
+        }
+      ]
+    },
+    {
+      "name": "Light Meals",
+      "name_de": "Kleine Gerichte",
+      "items": [
+        {
+          "name": "Sandwiches",
+          "description": "Fresh daily",
+          "description_de": "Täglich frisch"
+        },
+        {
+          "name": "Salads",
+          "description": "Fresh and healthy",
+          "description_de": "Frisch und gesund"
+        },
+        {
+          "name": "Tapas",
+          "description": "Small plates",
+          "description_de": "Kleine Teller"
+        }
+      ]
+    }
+  ],
+  "dietary_options": {
+    "vegan": true,
+    "vegetarian": true,
+    "gluten_free": false
+  },
+  "price_range": "€1 - €10",
+  "payment": "Cash only / Nur Barzahlung"
+}
